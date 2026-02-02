@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: 400px 400px 400px;
+}
+.section1{
+    background-image: url(./appa.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    
+}
+.section1>article{
+    background-color: #79bfd6ce;
+    height: 100%;
+    transition: 2s;
+}
+
+.section1>article:hover{
+    background-color: transparent;
+}
+
+.section2{
+    grid-column: span 2;
+    background-image: url(./amma_appa.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.section2>article{
+    background-color: #8079b5d0;
+    height: 100%;
+    transition: 2s;
+}
+.section2>article:hover{
+    background-color: transparent;
+}
+
+.section3{
+    grid-column: span 2;
+    background-image: url(./me_swe_appa.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.section3>article{
+    background-color: #e5928ada;
+    height: 100%;
+    transition: 2s;
+}
+.section3>article:hover{
+    background-color: transparent;
+}
+
+.section4{
+    background-image: url(./rev_appa.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.section4>article{
+    background-color: #d9ae8bd7;
+    height: 100%;
+    transition: 2s;
+}
+.section4>article:hover{
+    background-color: transparent;
+}
+
+.section5{
+    background-image: url(./WhatsApp\ Image\ 2026-02-03\ at\ 12.22.20\ AM.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.section5>article{
+    background-color: #809ad1dc;
+    height: 100%;
+    transition: 2s;
+}
+.section5>article:hover{
+    background-color: transparent;
+}
+
+.section6{
+    grid-column: span 2;
+    background-image: url(./six.jpeg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+}
+.section6>article{
+    background-color: #7ab096da;
+    height: 100%;
+    transition: 2s;
+}
+.section6>article:hover{
+    background-color: transparent;
+}
