@@ -15,7 +15,6 @@ main{
     background-position: center;
     background-repeat: no-repeat;
     height: 100%;
-    
 }
 .section1>article{
     background-color: #79bfd6ce;
@@ -108,4 +107,5 @@ main{
 }
 .section6>article:hover{
     background-color: transparent;
+
 }
