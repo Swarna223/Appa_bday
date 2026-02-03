@@ -3,7 +3,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 main{
     display: grid;
     grid-template-columns: 40% 20% 40%;
@@ -109,3 +108,4 @@ main{
     background-color: transparent;
 
 }
+
